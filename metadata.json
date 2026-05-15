@@ -1,0 +1,6 @@
+{
+  "name": "Narzędzia Online - Gotowe pod AdSense",
+  "description": "Prosta strona z użytecznymi narzędziami (licznik słów, generator haseł), zoptymalizowana pod umieszczenie reklam Google AdSense.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
